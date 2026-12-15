@@ -1,0 +1,9 @@
+.git
+.vscode
+.idea
+release
+node_modules
+package.json
+
+# Lock files
+package-lock.json
